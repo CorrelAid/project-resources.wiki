@@ -1,4 +1,4 @@
-Welcome to the sCaleGrassDiv wiki!
+Welcome to the project resources wiki!
 
 Here you can find info on how to set up and contribute code to the project:
 
